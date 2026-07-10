@@ -1,0 +1,11 @@
+name: chart
+org: shadcn-spex
+version: 0.1.0
+description: "Behavioral contract for shadcn/ui Chart: per-chart --color-* theming via a scoped style element, tooltip label/indicator/value rendering rules, and legend rendering around Recharts."
+license: MIT
+repository: https://github.com/shadcn-spex/chart
+languages: [en]
+reference:
+  typescript:
+    agent: Claude Code
+    model: claude-fable-5
